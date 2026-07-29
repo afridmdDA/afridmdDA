@@ -65,6 +65,5 @@ With over 4 years of experience delivering data solutions in the healthcare and 
 
 ---
 📫 **Let's Connect:** 
-* 💼 **LinkedIn:** [Afrid Mohd](https://www.linkedin.com/) *(Add your link here!)*
 * 📊 **Kaggle:** [My Kaggle Profile](https://www.kaggle.com/) 
 * ✉️ **Email:** afridm008@gmail.com
